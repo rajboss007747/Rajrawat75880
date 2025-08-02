@@ -1,0 +1,2 @@
+# ✅ Telegram Bot Token only
+TELEGRAM_BOT_TOKEN = '8110569767:AAFet9r9K8VEl7MjiWYerVRroghcDq9JOyY'
